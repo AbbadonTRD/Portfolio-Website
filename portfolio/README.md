@@ -7,7 +7,7 @@
 
 
 
-## <a name="tech-stack">⚙️ Tech Stack</a>
+## <a name="tech-stack">Tech Stack</a>
 
 - Next.js
 - Three.js
@@ -21,11 +21,11 @@
 <summary><code>tailwind.config.ts</code></summary>
 
 
-## <a name="links">🔗 Assets</a>
+## <a name="links">Assets</a>
 
 Assets used in the project can be found [here](https://drive.google.com/file/d/1ZmtiMilUYTp1wkiXWMFX6AUk-msE981-/view?usp=sharing)
 
-## <a name="more">🚀 More</a>
+## <a name="more">More</a>
 
 **Advance your skills with Next.js 14 Pro Course**
 
