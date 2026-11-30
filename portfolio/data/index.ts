@@ -181,11 +181,11 @@ export const projects = [
   {
     id: 9,
     title: "Starnite Website",
-    des: "Corporate website for Starnite software",
+    des: "Landing page for Starnite software, designed in Framer. A self-hosted version is planned.",
     img: "/Screenshot 2025-08-28 164933.png",
-    iconLists: ["/re.svg", "/ts.svg", "/tail.svg"],
-    link: "https://starnite.ch/",
-    status: "completed",
+    iconLists: [],
+    link: "https://more-usability-200568.framer.app/",
+    status: "in-progress",
   },
   {
     id: 10,
