@@ -98,6 +98,15 @@ export const projects = [
     status: "completed",
   },
   {
+    id: 14,
+    title: "Bootstrap Dashboard",
+    des: "A live data dashboard on five public APIs plus Swiss public transport: plain HTML, Bootstrap 5.3 and jQuery, no build step.",
+    img: "/bootstrap.webp",
+    iconLists: [],
+    link: "https://bootstrap.duneify.com/",
+    status: "completed",
+  },
+  {
     id: 1,
     title: "Carvalho Recruiting",
     des: "Recruiting site for carvalho-recruiting.ch",
