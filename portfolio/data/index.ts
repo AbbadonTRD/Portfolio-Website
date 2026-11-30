@@ -108,11 +108,11 @@ export const projects = [
   },
   {
     id: 2,
-    title: "School Project",
-    des: "A project for school that I am currently working on",
+    title: "JobMatch",
+    des: "School project: swipe your way to an apprenticeship. Match, apply, done. Includes our project docs, Gantt chart and shareholder pitch.",
     img: "/Picture2.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "https://jobmatch.fun/",
+    link: "https://abbadontrd.github.io/milk-jugglers-match-maker-21125/",
     status: "completed",
   },
   {
@@ -145,10 +145,10 @@ export const projects = [
   {
     id: 6,
     title: "IT-Frauenfeld",
-    des: "IT services website featuring booking functionality and a blog section.",
+    des: "An experimental side project: a local IT support business with booking and a blog. It never launched and the repo is archived, but the website is still online.",
     img: "/Picture6.svg",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/Supabase Icon.svg", "/ghost.svg", "/vite.svg"],
-    link: "https://it-frauenfeld.ch/",
+    link: "https://abbadontrd.github.io/IT-FF/",
     status: "completed",
   },
   {
