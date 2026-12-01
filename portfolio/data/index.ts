@@ -107,6 +107,15 @@ export const projects = [
     status: "completed",
   },
   {
+    id: 15,
+    title: "Swisscom Timeline",
+    des: "An interactive timeline of Swiss telecommunications, from the first telegraph line in 1852 to Swisscom's 5G era. Built during my apprenticeship at Swisscom.",
+    img: "/timeline.webp",
+    iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/vite.svg"],
+    link: "https://abbadontrd.github.io/TImeline-Swisscom/",
+    status: "completed",
+  },
+  {
     id: 1,
     title: "Carvalho Recruiting",
     des: "Recruiting site for carvalho-recruiting.ch",
