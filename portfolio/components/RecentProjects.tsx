@@ -57,6 +57,10 @@ const RecentProjects = () => {
                         <p className="flex lg:text-lg md:text-xs text-sm text-yellow-500">
                           In Progress
                         </p>
+                      ) : item.status === "updating" ? (
+                        <p className="flex lg:text-lg md:text-xs text-sm text-emerald-400">
+                          Released · Updating
+                        </p>
                       ) : (
                         <p className="flex lg:text-lg md:text-xs text-sm text-purple">
                           View Project

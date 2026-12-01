@@ -86,7 +86,7 @@ export const projects = [
     img: "/viebook.webp",
     iconLists: [],
     link: "https://abbadontrd.github.io/vieBook-Updater-W11/",
-    status: "in-progress",
+    status: "updating",
   },
   {
     id: 13,
