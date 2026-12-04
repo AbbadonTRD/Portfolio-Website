@@ -49,7 +49,7 @@ export const gridItems = [
 
   {
     id: 5,
-    title: "Currently building a Software called Starnite",
+    title: "Currently building JFP-1, a pocket MP3 player from scratch",
     description: "The Inside Scoop",
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
@@ -91,11 +91,11 @@ export const projects = [
   {
     id: 13,
     title: "Duneify",
-    des: "My home-lab front door: a hidden landing page with a CRT look and an animated mascot, leading to my self-hosted services.",
+    des: "Redesigning my home-lab landing page from scratch. The first version had a CRT look and an animated mascot, but I want something better.",
     img: "/duneify.webp",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/vite.svg", "/gsap.svg"],
     link: "https://duneify.com/",
-    status: "completed",
+    status: "in-progress",
   },
   {
     id: 14,
@@ -130,7 +130,7 @@ export const projects = [
     des: "School project: swipe your way to an apprenticeship. Match, apply, done. Includes our project docs, Gantt chart and shareholder pitch.",
     img: "/Picture2.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "https://abbadontrd.github.io/milk-jugglers-match-maker-21125/",
+    link: "https://abbadontrd.github.io/JobMatchButBetter/",
     status: "completed",
   },
   {
@@ -153,8 +153,8 @@ export const projects = [
   },
   {
     id: 5,
-    title: "Vibe Coded Construction Site",
-    des: "Landing page for Starnite software development progress",
+    title: "First time using Spline",
+    des: "My first project built with Spline 3D, experimenting with interactive 3D on the web.",
     img: "/Picture5.svg",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg"],
     link: "https://create-modern-under-4tqb.bolt.host/",
@@ -264,7 +264,7 @@ export const workExperience = [
   {
     id: 1,
     title: "UI/UX Expert",
-    desc: "Leveraging UX/UI expertise to design visually appealing and intuitive interfaces. Currently contributing to Starnite, an all-in-one CRM for Marketing & Media.",
+    desc: "Leveraging UX/UI expertise to design visually appealing and intuitive interfaces. Currently building JFP-1, a pocket music player designed from the case to the firmware.",
     desc2: "Leading the development of an innovative school software for Schulen Frauenfeld, designed to transform the educational experience.",
     className: "md:col-span-2",
     thumbnail: "/exp1.svg",
@@ -278,8 +278,8 @@ export const workExperience = [
   },
   {
     id: 3,
-    title: "Starnite Creator",
-    desc: "LOOKING TO SECURE FUNDING FOR THE NEXT PHASE OF DEVELOPMENT, INCLUDING AI INTEGRATION AND MARKET EXPANSION. BE PART OF INNOVATION. ",
+    title: "JFP-1 Creator",
+    desc: "Building a pocket music player from scratch: ESP32-S3 hardware, touch wheel, microSD and offline playback. Designed from the 3D-printed case to the firmware.",
     className: "md:col-span-2",
     thumbnail: "/exp3.svg",
   },
