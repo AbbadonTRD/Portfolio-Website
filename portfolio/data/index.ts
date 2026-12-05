@@ -85,7 +85,7 @@ export const projects = [
     des: "A fast Windows reader for beook school books with study sets, an AI study helper and phone sync. Updates itself.",
     img: "/viebook.webp",
     iconLists: [],
-    link: "https://abbadontrd.github.io/vieBook-Updater-W11/",
+    link: "https://abbadontrd.github.io/viebBook-Updater-W11/",
     status: "updating",
   },
   {
@@ -95,7 +95,7 @@ export const projects = [
     img: "/duneify.webp",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg", "/vite.svg", "/gsap.svg"],
     link: "https://duneify.com/",
-    status: "in-progress",
+    status: "reworking",
   },
   {
     id: 14,
@@ -194,7 +194,7 @@ export const projects = [
     img: "/Screenshot 2025-08-28 164933.png",
     iconLists: [],
     link: "https://more-usability-200568.framer.app/",
-    status: "in-progress",
+    status: "on-hold",
   },
   {
     id: 10,
@@ -203,7 +203,7 @@ export const projects = [
     img: "/picture1.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
     link: "https://www.instagram.com/ltmedia.ch/",
-    status: "in-progress",
+    status: "on-hold",
   }
 ];
 
