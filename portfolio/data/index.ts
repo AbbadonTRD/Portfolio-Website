@@ -182,7 +182,7 @@ export const projects = [
     id: 8,
     title: "tiago-carvalho.ch",
     des: "My professional portfolio: Swisscom apprenticeship, work projects and experience, built with React and Three.js.",
-    img: "/Picture8.svg",
+    img: "/cv-website.webp",
     iconLists: ["/re.svg", "/ts.svg", "/tail.svg"],
     link: "https://tiago-carvalho.ch/",
     status: "completed",
