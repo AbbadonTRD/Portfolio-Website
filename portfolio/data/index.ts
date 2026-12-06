@@ -194,7 +194,7 @@ export const projects = [
     img: "/Screenshot 2025-08-28 164933.png",
     iconLists: [],
     link: "https://more-usability-200568.framer.app/",
-    status: "coming-soon",
+    status: "on-hold",
   },
   {
     id: 10,
@@ -203,7 +203,7 @@ export const projects = [
     img: "/picture1.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
     link: "https://www.instagram.com/ltmedia.ch/",
-    status: "coming-soon",
+    status: "on-hold",
   }
 ];
 
