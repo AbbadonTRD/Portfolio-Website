@@ -107,6 +107,15 @@ export const projects = [
     status: "completed",
   },
   {
+    id: 16,
+    title: "Swisscom Treue-Paket",
+    des: "Prototype and thinking agenda for UK 368: a loyalty package concept for long-standing Swisscom customers, with a clickable prototype, built-in usability testing and real test results.",
+    img: "/treuepaket.webp",
+    iconLists: [],
+    link: "https://abbadontrd.github.io/Swisscom-Treue-Paket/",
+    status: "completed",
+  },
+  {
     id: 15,
     title: "Swisscom Timeline",
     des: "An interactive timeline of Swiss telecommunications, from the first telegraph line in 1852 to Swisscom's 5G era. Built during my apprenticeship at Swisscom.",
