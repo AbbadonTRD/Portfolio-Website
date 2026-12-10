@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <circle cx="16" cy="16" r="15" fill="#000319"/>
+  <circle cx="16" cy="16" r="13" fill="#14142a" stroke="#CBACF9" stroke-width="1"/>
+  <text x="16" y="17" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#fff">T</text>
+</svg>
